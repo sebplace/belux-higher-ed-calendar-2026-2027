@@ -43,42 +43,6 @@
   },
   "events": [
     {
-      "id": "ev-azure-modernization-hack",
-      "title": "Microsoft Azure Modernization Hack",
-      "titleOfficial": "Microsoft Azure Modernization Hack",
-      "track": "General",
-      "theme": "cloud",
-      "format": "onsite",
-      "start": "2026-10-13",
-      "end": "2026-10-13",
-      "timeStart": "09:00",
-      "timeEnd": "16:00",
-      "datePrecision": "day",
-      "registration": "open",
-      "url": "https://msevents.microsoft.com/event?id=2336117916",
-      "language": {
-        "fr": "Anglais",
-        "nl": "Engels",
-        "en": "English"
-      },
-      "verified": "2026-09-09",
-      "venue": {
-        "fr": "Bruxelles",
-        "nl": "Brussel",
-        "en": "Brussels"
-      },
-      "audience": {
-        "fr": "Spécialistes et responsables IT — niveau L200-L300",
-        "nl": "IT-experts en -beheerders, IT-beslissers — niveau L200-L300",
-        "en": "IT experts and administrators, IT decision-makers — level L200-L300"
-      },
-      "benefit": {
-        "fr": "Atelier pratique de modernisation d'applications .NET et Java avec GitHub Copilot, et migration de bases SQL Server vers Azure. Ordinateur portable requis, abonnement Azure fourni.",
-        "nl": "Praktische hack rond het moderniseren van .NET- en Java-applicaties met GitHub Copilot, en migratie van SQL Server-databases naar Azure. Eigen laptop vereist, Azure-omgeving voorzien.",
-        "en": "Hands-on hack modernising .NET and Java applications with GitHub Copilot, plus SQL Server database migration to Azure. Bring your laptop, Azure environment provided."
-      }
-    },
-    {
       "id": "ev-ai-skilling-sessions",
       "title": "Microsoft AI Skilling Sessions | Public Sector Belgium",
       "titleOfficial": "Microsoft AI Skilling Sessions | Public Sector Belgium",
@@ -125,80 +89,6 @@
       }
     },
     {
-      "id": "ev-mbrc-cambridge",
-      "title": "Research Executive Briefing — Cambridge (UK)",
-      "titleOfficial": "Research Executive Briefing (Cambridge, UK)",
-      "track": "Research",
-      "theme": "research",
-      "format": "onsite",
-      "start": "2026-11-18",
-      "end": "2026-11-19",
-      "timeStart": null,
-      "timeEnd": null,
-      "datePrecision": "range",
-      "provisional": true,
-      "ics": false,
-      "registration": "contact",
-      "url": "mailto:splace@microsoft.com,joclaes@microsoft.com?subject=Research%20Executive%20Briefing%20Cambridge",
-      "language": {
-        "fr": "Anglais",
-        "nl": "Engels",
-        "en": "English"
-      },
-      "verified": "2026-10-09",
-      "venue": {
-        "fr": "Cambridge (Royaume-Uni)",
-        "nl": "Cambridge (VK)",
-        "en": "Cambridge (UK)"
-      },
-      "audience": {
-        "fr": "VP R&D, chief scientists, direction de la recherche, responsables stratégie de recherche et calcul avancé",
-        "nl": "VP R&D, chief scientists, onderzoeksdirecteuren, beslissers onderzoeksstrategie en advanced computing",
-        "en": "VPs of R&D, chief scientists, research directors, research strategy and advanced computing decision-makers"
-      },
-      "benefit": {
-        "fr": "Événement de 2 jours, les 18 et 19 novembre 2026. Réception et dîner de direction le premier soir, puis briefing exécutif sur l'IA, le calcul avancé et la découverte scientifique, la vision et la roadmap Microsoft, et des échanges avec le consortium de recherche de Cambridge.",
-        "nl": "Tweedaags event, op 18 en 19 november 2026. Netwerkreceptie en diner voor directieleden op de eerste avond, gevolgd door een executive briefing over AI, advanced computing en wetenschappelijke ontdekking, de Microsoft-visie en -roadmap, en gesprekken met het onderzoeksconsortium van Cambridge.",
-        "en": "Two-day event, 18–19 November 2026. Executive networking reception and dinner on the first evening, followed by an executive briefing on AI, advanced computing and scientific discovery, Microsoft vision and roadmap, and discussions with the Cambridge research consortium."
-      }
-    },
-    {
-      "id": "ev-ignite",
-      "title": "Microsoft Ignite: Tech Conference",
-      "titleOfficial": "Microsoft Ignite",
-      "track": "General",
-      "theme": "ai",
-      "format": "online",
-      "start": "2026-11-17",
-      "end": "2026-11-20",
-      "timeStart": null,
-      "timeEnd": null,
-      "datePrecision": "range",
-      "registration": "open",
-      "url": "https://ignite.microsoft.com/en-US/home",
-      "language": {
-        "fr": "Anglais",
-        "nl": "Engels",
-        "en": "English"
-      },
-      "verified": "2026-09-09",
-      "venue": {
-        "fr": "San Francisco (Moscone Center) + en ligne",
-        "nl": "San Francisco (Moscone Center) + online",
-        "en": "San Francisco (Moscone Center) + online"
-      },
-      "audience": {
-        "fr": "Profils tech et IT Pro, développement, direction",
-        "nl": "Tech-first / IT Pro, developers, beslissers",
-        "en": "Tech-first / IT Pro, developers, decision-makers"
-      },
-      "benefit": {
-        "fr": "La feuille de route IA et cloud de Microsoft en avant-première, avec ateliers, certifications et rencontres avec les équipes produit.",
-        "nl": "De AI- en cloudroadmap van Microsoft als eerste ontdekken, met labs, certificeringen en ontmoetingen met productexperts.",
-        "en": "See Microsoft's AI and cloud roadmap first, with labs, certifications and access to product experts."
-      }
-    },
-    {
       "id": "ev-dynamics-student-engagement",
       "title": "Transforming Student Engagement with Dynamics 365 CRM, Contact Center & AI",
       "titleOfficial": "Transforming Student Engagement with Dynamics 365 CRM, Contact Center & AI",
@@ -236,147 +126,39 @@
       }
     },
     {
-      "id": "ev-github-ubb-budgets",
-      "title": "Understanding Budgets for UBB: Master GitHub Usage-Based Billing",
-      "titleOfficial": "Understanding Budgets for UBB: Master GitHub Usage-Based Billing",
+      "id": "ev-digital-sovereignty-day",
+      "title": "Microsoft Digital Sovereignty Day — Belgium",
+      "titleOfficial": "Digital Sovereignty Day",
       "theme": "cloud",
-      "track": "General",
-      "format": "online",
-      "timeStart": null,
-      "timeEnd": null,
-      "datePrecision": "day",
-      "language": {
-        "fr": "Anglais",
-        "nl": "Engels",
-        "en": "English"
-      },
-      "verified": "2026-10-09",
-      "venue": {
-        "fr": "En ligne (webinaire Xebia)",
-        "nl": "Online (Xebia-webinar)",
-        "en": "Online (Xebia webinar)"
-      },
-      "start": "2026-10-13",
-      "end": "2026-10-13",
-      "registration": "open",
-      "url": "https://events.xebia.com/master-github-usage-based-billing-oct-13",
-      "audience": {
-        "fr": "Responsables IT, plateformes développeur, architectes et FinOps",
-        "nl": "IT-verantwoordelijken, developer-platformteams, architecten en FinOps",
-        "en": "IT leads, developer-platform teams, architects and FinOps"
-      },
-      "benefit": {
-        "fr": "Comprendre et maîtriser la facturation GitHub à l'usage (budgets, consommation d'IA), avec notre partenaire Xebia.",
-        "nl": "De GitHub-facturering op basis van verbruik (budgetten, AI-verbruik) begrijpen en beheersen, met onze partner Xebia.",
-        "en": "Understand and manage GitHub usage-based billing (budgets, AI consumption), delivered with our partner Xebia."
-      }
-    },
-    {
-      "id": "ev-token-economics",
-      "title": "Improving Outcomes While Managing Token Spend",
-      "titleOfficial": "Improving Outcomes While Managing Token Spend (Token Economics)",
-      "theme": "ai",
-      "track": "General",
-      "format": "online",
-      "timeStart": null,
-      "timeEnd": null,
-      "datePrecision": "day",
-      "language": {
-        "fr": "Anglais",
-        "nl": "Engels",
-        "en": "English"
-      },
-      "verified": "2026-10-09",
-      "venue": {
-        "fr": "En ligne (Microsoft Teams Webinar)",
-        "nl": "Online (Microsoft Teams Webinar)",
-        "en": "Online (Microsoft Teams Webinar)"
-      },
-      "start": "2026-10-14",
-      "end": "2026-10-14",
-      "registration": "open",
-      "url": "https://events.teams.microsoft.com/event/474970f0-e74e-4c86-b8f1-7564a629b055@9ca75128-a244-4596-877b-f24828e476e2",
-      "audience": {
-        "fr": "Direction IT, architectes, FinOps et équipes utilisant GitHub Copilot ou des services d'IA à l'usage",
-        "nl": "IT-leiding, architecten, FinOps en teams die GitHub Copilot of AI-diensten op basis van verbruik gebruiken",
-        "en": "IT leadership, architects, FinOps and teams adopting GitHub Copilot or usage-based AI services"
-      },
-      "benefit": {
-        "fr": "Piloter les dépenses en tokens d'IA (budgets, résultats) sans freiner l'adoption.",
-        "nl": "De uitgaven aan AI-tokens (budgetten, resultaten) sturen zonder de adoptie te remmen.",
-        "en": "Manage AI token spend (budgets, outcomes) without slowing adoption."
-      }
-    },
-    {
-      "id": "ev-digital-sovereignty",
-      "title": "Microsoft Digital Sovereignty Options",
-      "titleOfficial": "Microsoft Digital Sovereignty Options, Customer Virtual Webinar",
-      "theme": "cloud",
-      "track": "General",
-      "format": "online",
-      "timeStart": "10:00",
-      "timeEnd": "11:00",
-      "datePrecision": "day",
-      "language": {
-        "fr": "Anglais",
-        "nl": "Engels",
-        "en": "English"
-      },
-      "verified": "2026-10-09",
-      "venue": {
-        "fr": "En ligne (Microsoft Teams)",
-        "nl": "Online (Microsoft Teams)",
-        "en": "Online (Microsoft Teams)"
-      },
-      "start": "2026-11-03",
-      "end": "2026-11-03",
-      "registration": "contact",
-      "url": "mailto:splace@microsoft.com,joclaes@microsoft.com?subject=Microsoft%20Digital%20Sovereignty%20Options%20-%203%20novembre%202026",
-      "audience": {
-        "fr": "Direction IT, juridique/DPO et responsables cloud",
-        "nl": "IT-leiding, juridisch/DPO en cloudverantwoordelijken",
-        "en": "IT leadership, legal/DPO and cloud leads"
-      },
-      "benefit": {
-        "fr": "Découvrir les options de souveraineté numérique proposées par Microsoft aux clients européens.",
-        "nl": "De opties voor digitale soevereiniteit ontdekken die Microsoft aan Europese klanten biedt.",
-        "en": "Discover the digital sovereignty options Microsoft offers European customers."
-      }
-    },
-    {
-      "id": "ev-security-frontier-day",
-      "title": "Security Frontier Transformation Day",
-      "titleOfficial": "Security Frontier Transformation Day",
-      "theme": "security",
       "track": "General",
       "format": "onsite",
       "timeStart": "09:00",
-      "timeEnd": "17:00",
+      "timeEnd": "18:00",
       "datePrecision": "day",
       "language": {
         "fr": "Anglais",
         "nl": "Engels",
         "en": "English"
       },
-      "verified": "2026-10-13",
+      "verified": "2026-12-02",
       "venue": {
-        "fr": "The Mix, Bruxelles",
-        "nl": "The Mix, Brussel",
-        "en": "The Mix, Brussels"
+        "fr": "Bureaux Microsoft, Zaventem",
+        "nl": "Microsoft-kantoren, Zaventem",
+        "en": "Microsoft offices, Zaventem"
       },
-      "start": "2026-11-26",
-      "end": "2026-11-26",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
       "registration": "open",
-      "url": "https://msevents.microsoft.com/event?id=1957425448",
+      "url": "https://msevents.microsoft.com/event?id=3400834431",
       "audience": {
-        "fr": "RSSI et direction sécurité, responsables transformation IA et digitale, conformité et risques, stratèges technologiques",
-        "nl": "CISO's en security-executives, AI- en digitale-transformatieleiders, compliance- en risicoverantwoordelijken, technologiestrategen",
-        "en": "CISOs and security executives, AI and digital transformation leaders, risk and compliance professionals, technology strategists"
+        "fr": "Décideuses et décideurs métier le matin, décideuses et décideurs IT l'après-midi : direction, juridique/DPO, IT et cloud",
+        "nl": "Business-beslissers 's ochtends, IT-beslissers 's middags: directie, juridisch/DPO, IT en cloud",
+        "en": "Business decision-makers in the morning, IT decision-makers in the afternoon: leadership, legal/DPO, IT and cloud"
       },
       "benefit": {
-        "fr": "Comprendre comment la sécurité sert de socle à l'IA : modèles d'affaires portés par l'IA, stratégie de sécurité intégrée centrée sur les données, confiance et conformité.",
-        "nl": "Begrijpen hoe beveiliging de basis vormt voor AI: AI-gedreven businessmodellen, geïntegreerde datagerichte beveiligingsstrategie, vertrouwen en compliance.",
-        "en": "See how security underpins AI: AI-powered business models, an integrated data-centred security strategy, and the link between trust and compliance."
+        "fr": "Une journée pour passer de l'exigence de souveraineté à l'action : keynote de Peter Hinssen, engagements numériques européens de Microsoft, volet juridique, IA souveraine avec Mistral, puis ateliers techniques sur Azure Local et le continuum de l'IA. Inscription possible pour la journée ou une demi-journée.",
+        "nl": "Een dag om soevereiniteit van vereiste naar praktijk te brengen: keynote van Peter Hinssen, Europese digitale commitments van Microsoft, juridisch perspectief, soevereine AI met Mistral en technische deep dives over Azure Local en het AI-continuüm. Inschrijven kan voor de volledige dag of een halve dag.",
+        "en": "A day to turn sovereignty from a requirement into action: keynote by Peter Hinssen, Microsoft's European Digital Commitments, a legal perspective, sovereign AI with Mistral, then technical deep dives on Azure Local and the AI continuum. Register for the full day or a half day."
       }
     }
   ]

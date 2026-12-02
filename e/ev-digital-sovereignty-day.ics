@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Microsoft Belux Higher Education Calendar//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-digital-sovereignty-day@sebplace.github.io
+DTSTAMP:20260909T120000Z
+DTSTART:20261208T080000Z
+DTEND:20261208T170000Z
+SUMMARY:Digital Sovereignty Day
+DESCRIPTION:Une journée pour passer de l'exigence de souveraineté à l'
+ action : keynote de Peter Hinssen\, engagements numériques européens d
+ e Microsoft\, volet juridique\, IA souveraine avec Mistral\, puis atelie
+ rs techniques sur Azure Local et le continuum de l'IA. Inscription possi
+ ble pour la journée ou une demi-journée.\n\nPublic : Décideuses et d
+ écideurs métier le matin\, décideuses et décideurs IT l'après-midi 
+ : direction\, juridique/DPO\, IT et cloud\n\nPlus d'informations : https
+ ://msevents.microsoft.com/event?id=3400834431\n\nhttps://sebplace.github
+ .io/belux-higher-ed-calendar-2026-2027/#ev-digital-sovereignty-day
+LOCATION:Bureaux Microsoft\, Zaventem
+URL:https://msevents.microsoft.com/event?id=3400834431
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

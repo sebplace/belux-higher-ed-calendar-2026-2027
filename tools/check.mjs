@@ -48,9 +48,9 @@ async function newPage(opts = {}) {
   };
   atLeast("recherche sans accent « superieur »", await q("superieur"), 1);
   check("recherche multi-mots « dynamics student »", await q("dynamics student"), 1);
-  check("recherche multi-mots « security brussels »", await q("security brussels"), 1);
+  check("recherche multi-mots « sovereignty zaventem »", await q("sovereignty zaventem"), 1);
   atLeast("recherche « presentiel »", await q("presentiel"), 1);
-  atLeast("recherche néerlandaise « onderzoek »", await q("onderzoek"), 1);
+  atLeast("recherche néerlandaise « soevereiniteit »", await q("soevereiniteit"), 1);
   check("recherche sans résultat", await q("zzzz"), 0);
   check("message vide affiché", await page.locator("#empty").isVisible(), true);
 
