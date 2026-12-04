@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Microsoft Belux Higher Education Calendar//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ev-github-copilot-day@sebplace.github.io
+DTSTAMP:20260909T120000Z
+DTSTART:20261215T160000Z
+DTEND:20261215T160000Z
+SUMMARY:GitHub Copilot Day: Build alongside Copilot from idea to merge
+DESCRIPTION:Démonstrations en direct de GitHub Copilot\, de l'idée à l
+ a fusion du code : choix des modèles avec Copilot Fusion\, automatisati
+ ons de tâches récurrentes et questions-réponses avec les équipes Git
+ Hub et Microsoft.\n\nPublic : Développeuses et développeurs\, équipes
+  IT\, enseignant·es et chercheuses et chercheurs qui codent\n\nPlus d'i
+ nformations : https://github.com/events/github-copilot-day/2026-12\n\nht
+ tps://sebplace.github.io/belux-higher-ed-calendar-2026-2027/#ev-github-c
+ opilot-day
+LOCATION:En ligne (diffusion en direct)
+URL:https://github.com/events/github-copilot-day/2026-12
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

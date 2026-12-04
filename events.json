@@ -160,6 +160,42 @@
         "nl": "Een dag om soevereiniteit van vereiste naar praktijk te brengen: keynote van Peter Hinssen, Europese digitale commitments van Microsoft, juridisch perspectief, soevereine AI met Mistral en technische deep dives over Azure Local en het AI-continuüm. Inschrijven kan voor de volledige dag of een halve dag.",
         "en": "A day to turn sovereignty from a requirement into action: keynote by Peter Hinssen, Microsoft's European Digital Commitments, a legal perspective, sovereign AI with Mistral, then technical deep dives on Azure Local and the AI continuum. Register for the full day or a half day."
       }
+    },
+    {
+      "id": "ev-github-copilot-day",
+      "title": "GitHub Copilot Day — December 2026",
+      "titleOfficial": "GitHub Copilot Day: Build alongside Copilot from idea to merge",
+      "theme": "ai",
+      "track": "General",
+      "format": "online",
+      "timeStart": "17:00",
+      "timeEnd": null,
+      "datePrecision": "day",
+      "language": {
+        "fr": "Anglais",
+        "nl": "Engels",
+        "en": "English"
+      },
+      "verified": "2026-12-04",
+      "venue": {
+        "fr": "En ligne (diffusion en direct)",
+        "nl": "Online (livestream)",
+        "en": "Online (live stream)"
+      },
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "registration": "open",
+      "url": "https://github.com/events/github-copilot-day/2026-12",
+      "audience": {
+        "fr": "Développeuses et développeurs, équipes IT, enseignant·es et chercheuses et chercheurs qui codent",
+        "nl": "Ontwikkelaars, IT-teams, docenten en onderzoekers die programmeren",
+        "en": "Developers, IT teams, lecturers and researchers who code"
+      },
+      "benefit": {
+        "fr": "Démonstrations en direct de GitHub Copilot, de l'idée à la fusion du code : choix des modèles avec Copilot Fusion, automatisations de tâches récurrentes et questions-réponses avec les équipes GitHub et Microsoft.",
+        "nl": "Live demo's van GitHub Copilot, van idee tot merge: modelkeuze met Copilot Fusion, automatisering van terugkerend werk en live Q&A met de teams van GitHub en Microsoft.",
+        "en": "Live GitHub Copilot demos from idea to merge: model choice with Copilot Fusion, automations for recurring work, and live Q&A with GitHub and Microsoft teams."
+      }
     }
   ]
 }
